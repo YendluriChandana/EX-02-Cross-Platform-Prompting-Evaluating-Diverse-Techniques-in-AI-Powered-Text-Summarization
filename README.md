@@ -37,56 +37,157 @@ Input Text:
 
 Artificial Intelligence is transforming various industries. It helps businesses automate tasks, improve decision-making, reduce human effort and increase productivity. AI is widely used in healthcare, education, banking and transportation.
 
-1. Basic Prompt Output:
+1. Basic Prompt
+A simple instruction given to AI without additional details.
+```
+Summarize the following text:
 
-Artificial Intelligence improves productivity by automating tasks and supporting decision-making. It is used in healthcare, education, banking and transportation.
+Artificial Intelligence is transforming various industries.
+It helps businesses automate tasks, improve decision-making,
+reduce human effort and increase productivity.
+AI is widely used in healthcare, education, banking and transportation.
+```
+
+Expected Output:
+
+Artificial Intelligence improves productivity by automating tasks and supporting decision-making. It is used in industries such as healthcare, education, banking and transportation.
+
 
 2. Role Prompt Output:
 
+Assign a specific role to AI so that it responds from that perspective.
+
+Prompt:
+```
+
+Act as a professional content summarizer.
+Summarize the following text in simple English:
+
+Artificial Intelligence is transforming various industries.
+It helps businesses automate tasks, improve decision-making,
+reduce human effort and increase productivity.
+AI is widely used in healthcare, education, banking and transportation.
+```
+Expected Output:
+
 AI is changing many industries by automating work, reducing human effort and improving decisions. It is commonly used in healthcare, education, banking and transportation.
 
-3. Context Prompt Output:
+
+3. Context Prompt
+Provide background information to help AI understand the purpose of the task.
+```
+I am a college student preparing notes for my examination.
+Summarize the following text so that I can understand
+and remember the important points easily.
+
+Artificial Intelligence is transforming various industries.
+It helps businesses automate tasks, improve decision-making,
+reduce human effort and increase productivity.
+AI is widely used in healthcare, education, banking and transportation.
+```
+Expected Output:
 
 Artificial Intelligence (AI) is changing different industries.
+
+Important points:
 - Automates tasks.
 - Reduces human effort.
 - Improves decision-making.
 - Increases productivity.
 - Used in healthcare, education, banking and transportation.
-4. Constraint Prompt Output:
+
+
+4. Constraint Prompt
+Give specific rules or limitations that AI must follow.
+```
+Summarize the following text using these constraints:
+1. Use simple English.
+2. Write only 3 sentences.
+3. Keep the summary under 50 words.
+4. Include all important information.
+5. Do not add outside information.
+
+Text:
+Artificial Intelligence is transforming various industries.
+It helps businesses automate tasks, improve decision-making,
+reduce human effort and increase productivity.
+AI is widely used in healthcare, education, banking and transportation.
+```
+Expected Output:
 
 Artificial Intelligence is transforming many industries. It automates tasks, reduces human effort, improves decision-making and increases productivity. It is widely used in healthcare, education, banking and transportation.
 
-5. Output Format Prompt Output:
 
-Title: Applications of Artificial Intelligence
 
-Short Summary: AI helps industries work faster and more efficiently.
+5. Output Format Prompt
+Tell AI exactly how the final answer should be organized.
 
+Prompt:
+```
+
+Summarize the following text in this format:
+
+Title:
+Short Summary:
 Key Points:
-- Automates tasks.
-- Reduces human effort.
-- Improves decision-making.
-- Increases productivity.
-- Used in healthcare, education, banking and transportation.
-Conclusion: AI plays an important role in improving modern industries.
+Conclusion:
 
-6. Final Combined Prompt Output:
+Use simple English and bullet points.
+
+Text:
+Artificial Intelligence is transforming various industries.
+It helps businesses automate tasks, improve decision-making,
+reduce human effort and increase productivity.
+AI is widely used in healthcare, education, banking and transportation.
+
+```
+Expected Output:
 
 Title: Applications of Artificial Intelligence
 
 Short Summary:
-
-Artificial Intelligence is transforming industries by automating tasks, reducing human effort and improving productivity.
+AI helps industries work faster and more efficiently.
 
 Key Points:
-- Automates business operations.
+- Automates tasks.
+- Reduces human effort.
 - Improves decision-making.
 - Increases productivity.
 - Used in healthcare, education, banking and transportation.
 Conclusion:
+AI plays an important role in improving modern industries.
+6. Final Prompt (Combining All Structures)
+This is the upgraded prompt combining all five techniques.
+```
+Role:
+Act as an expert academic content summarizer.
 
-AI plays an important role in making industries more efficient and advanced.
+Context:
+I am a college student preparing examination notes.
+I need a summary that is easy to understand, learn and remember.
+
+Task:
+Summarize the given text about Artificial Intelligence.
+
+Constraints:
+1. Use simple English.
+2. Include all important information.
+3. Avoid unnecessary explanations.
+4. Do not add information that is not in the original text.
+5. Keep the summary within 50 words.
+
+Output Format:
+1. Title
+2. Short Summary
+3. Key Points (bullet points)
+4. Conclusion
+
+Text:
+Artificial Intelligence is transforming various industries.
+It helps businesses automate tasks, improve decision-making,
+reduce human effort and increase productivity.
+AI is widely used in healthcare, education, banking and transportation.
+```
 
 
 ## Result
